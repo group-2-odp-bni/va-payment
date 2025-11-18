@@ -1,0 +1,7 @@
+# Contoh file variabel.
+# Salin file ini ke terraform.tfvars dan isi dengan nilai Anda.
+
+project_id = "ganti-dengan-id-proyek-gcp-anda"
+region     = "us-central1"
+backend_image_url  = "docker.io/your-dockerhub-username/va-payment-service:latest"
+frontend_image_url = "docker.io/your-dockerhub-username/va-payment:latest"

@@ -1,0 +1,16 @@
+# Abaikan file state Terraform
+*.tfstate
+*.tfstate.*
+
+# Abaikan file rencana Terraform
+*.tfplan
+
+# Abaikan direktori .terraform
+.terraform/
+
+# Abaikan file log error
+crash.log
+crash.*.log
+
+# Abaikan file variabel lokal (jika Anda membuatnya)
+*.tfvars

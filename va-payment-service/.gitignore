@@ -1,0 +1,12 @@
+# Compiled binary
+va-payment-service
+va-payment-service.exe
+main
+main.exe
+
+# Environment variables
+.env
+
+# OS generated files
+.DS_Store
+Thumbs.db
